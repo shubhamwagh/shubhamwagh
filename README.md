@@ -15,7 +15,7 @@
 
 ### About
 
-- 🤖 Currently building perception and teleoperation systems for heavy machinery at **Hive Autonomy**
+- 🤖 Currently building perception, autonomy, and teleoperation systems for heavy machinery at **Hive Autonomy**
 - 🧠 Past roles in robot perception and ML at Augmodo, Extend Robotics, Veridium, and Q-Bot
 - 📄 IROS 2025 (Haptic-ACT), 2 US patents, top-5 finish in the OpenPack HAR challenge
 - 🛠️ Mobile robotics, computer vision, deep learning, deployment at the edge
@@ -24,16 +24,11 @@
 ---
 
 <p align="center">
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=shubhamwagh&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="Shubham's GitHub stats" height="165">
+<img src="https://raw.githubusercontent.com/shubhamwagh/shubhamwagh/refs/heads/main/metrics.svg" alt="Shubham's GitHub metrics">
+</p>
+
+<p align="center">
 <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=shubhamwagh&theme=tokyonight&hide_border=true" alt="Shubham's GitHub streak" height="165">
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamwagh&layout=compact&theme=tokyonight&hide_border=true" alt="Shubham's top languages">
-</p>
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=shubhamwagh&theme=tokyonight&no-frame=true&row=1&column=6" alt="Shubham's GitHub trophies">
 </p>
 
 <p align="center">
