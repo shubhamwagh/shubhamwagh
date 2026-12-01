@@ -24,10 +24,6 @@
 ---
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/shubhamwagh/shubhamwagh/main/metrics.svg" alt="Shubham's GitHub metrics">
-</p>
-
-<p align="center">
 <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=shubhamwagh&theme=tokyonight&hide_border=true" alt="Shubham's GitHub streak" height="165">
 </p>
 
