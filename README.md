@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Shubham Wagh 👋</h1>
 
-<h3 align="center">Robotics · Computer Vision · Machine Learning Engineer</h3>
+<h3 align="center">Robotics · Computer Vision · Machine Learning</h3>
 
 <p align="center">Building perception and autonomy stacks that run on real robots, not just in simulation.</p>
 
