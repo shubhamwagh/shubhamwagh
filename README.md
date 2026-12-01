@@ -23,6 +23,14 @@
 
 ---
 
+### Tech stack
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,opencv,ros,docker,kubernetes,aws,git,linux" alt="Tech stack icons">
+</p>
+
+---
+
 <p align="center">
 <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=shubhamwagh&theme=tokyonight&hide_border=true" alt="Shubham's GitHub streak" height="165">
 </p>
