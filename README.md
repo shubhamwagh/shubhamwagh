@@ -6,6 +6,7 @@
 
 <p align="center">
 <a href="https://shubhamwagh.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/-Portfolio-0a0a0a?style=flat&logo=About.me&logoColor=white"></a>
+<a href="https://blog.shublab.com"><img alt="Blog" src="https://img.shields.io/badge/-Blog-161616?style=flat&logo=rss&logoColor=white"></a>
 <a href="https://www.linkedin.com/in/shubhamwagh/"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white"></a>
 <a href="https://twitter.com/Shubham4894"><img alt="Twitter" src="https://img.shields.io/badge/-Twitter-1ca0f1?style=flat&logo=twitter&logoColor=white"></a>
 <a href="mailto:shubhamwagh48@gmail.com"><img alt="Email" src="https://img.shields.io/badge/-shubhamwagh48@gmail.com-c14438?style=flat&logo=Gmail&logoColor=white"></a>
@@ -19,6 +20,7 @@
 - 🧠 Past roles in robot perception and ML at Augmodo, Extend Robotics, Veridium, and Q-Bot
 - 📄 IROS 2025 (Haptic-ACT), 2 US patents, top-5 finish in the OpenPack HAR challenge
 - 🛠️ Mobile robotics, computer vision, deep learning, deployment at the edge
+- ✍️ Writing about robotics, ML and my homelab at [blog.shublab.com](https://blog.shublab.com)
 - 📫 Reach me at shubhamwagh48@gmail.com
 
 ---
